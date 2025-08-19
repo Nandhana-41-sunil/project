@@ -1,0 +1,53 @@
+{% include 'commonheader.html' %}
+    <h2 class="text-center text-success h1"> Doctor registration form</h2>
+    <div class="container mt-5" style="max-width: 500px;">
+<form method="post">
+    {% csrf_token %}
+
+<div class="mb-3">
+      <label for="nameInput" class="form-label">First name</label>
+      <input type="text" class="form-control" id="nameInput" placeholder="Enter your first name" name="name1" required />
+    </div>
+ <div class="mb-3">
+      <label for="nameInput" class="form-label">Last name</label>
+      <input type="text" class="form-control" id="nameInput" placeholder="Enter your last name" name="name2" required />
+    </div>
+    <div class="mb-3">
+      <label for="nameInput" class="form-label">Date of birth</label>
+      <input type="date" class="form-control" id="nameInput" placeholder="Enter your DOB" name="dob" required />
+    </div>
+<div class="mb-3">
+      <label for="nameInput" class="form-label">Age</label>
+      <input type="number" class="form-control" id="nameInput" placeholder="Enter your age" name="Age" required />
+    </div>
+    <div class="mb-3">
+      <label for="nameInput" class="form-label">Gender</label>
+      <select class="form-control" id="nameInput" placeholder="select"  name="gndr" required >
+        <option value="Male">Male</option>
+        <option value="Male">Female</option>
+        </select>
+    </div>
+<div class="mb-3">
+      <label for="nameInput" class="form-label">Adress</label>
+      <input type="text" class="form-control" id="nameInput" placeholder="Enter your Adress" name="Adrs" required />
+    </div>
+ <div class="mb-3">
+      <label for="phonenumberInput" class="form-label">number</label>
+      <input type="number" class="form-control" id="phonenumberInput" placeholder="Enter your number" name="numbr" required />
+    </div>
+ <div class="mb-3">
+      <label for="placeInput" class="form-label">Place</label>
+      <input type="text" class="form-control" id="phonenumberInput" placeholder="Enter your Place" name="plce" required />
+    </div>
+ <div class="mb-3">
+      <label for="nameInput" class="form-label">Which department would you like to get an appoinment form ?</label>
+      <input type="text" class="form-control" id="nameInput" placeholder="Enter " name="dept" required />
+    </div>
+<div class="mb-3">
+      <label for="nameInput" class="form-label">Which Procedure do you want to make an appoinment for ?</label>
+      <input type="text" class="form-control" id="nameInput" placeholder="Enter  details" name="detail" required />
+    </div>  
+    
+         <button type="submit" class="btn btn-primary w-100">Submit</button>
+ 
+    </form>

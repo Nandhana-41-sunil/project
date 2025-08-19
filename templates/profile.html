@@ -1,0 +1,23 @@
+{% include 'commonheader2.html' %}
+<body>
+
+<div class="container mt-5">
+  <div class="row justify-content-center">
+    <div class="col-md-6">
+      <div class="card shadow text-center p-4">
+        <img src="../static/media/{{request.user.image}}" alt="Profile Picture" class="profile-img mx-auto mb-3 w-50">
+        <h3 class="mb-0">{{request.user.first_name}}</h3>
+        <p class="list-inline-item">{{request.user.adress}}</p>
+        <p class="mt-3">{{request.user.place}}</p>
+        <ul class="list-inline mt-3">
+          <li class="list-inline-item"><strong>Email:</strong> {{request.user.username}}</li>
+          <li class="list-inline-item"><strong>Phone:</strong>{{request.user.number}}</li>
+        </ul>
+        <!-- <a href="#" class="btn btn-primary mt-3">Contact Me</a> -->
+      </div>
+      
+    </div>
+  </div>
+</div>
+</body>
+</html>
